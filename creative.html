@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>الهدف السابع: طاقة نظيفة وبأسعار معقولة | أهداف التنمية المستدامة</title>
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Google Fonts: Cairo for modern Arabic -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            background: linear-gradient(135deg, #e0f2e9 0%, #d4eafc 100%);
+            color: #1e2a3e;
+            line-height: 1.6;
+            scroll-behavior: smooth;
+        }
+
+        /* custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #cbd5e1;
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #2c7a4d;
+            border-radius: 10px;
+        }
+
+        /* header & navbar */
+        .header {
+            background: #0f3b2c;
+            background: linear-gradient(95deg, #0a2e22, #1b4d3e);
+            color: white;
+            padding: 1rem 2rem;
+            box-shadow: 0 10px 25px -5px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .nav-container {
+            max-width: 1300px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 1.6rem;
+            font-weight: 800;
+        }
+        .logo i {
+            font-size: 2rem;
+            color: #facc15;
+        }
+        .nav-links {
+            display: flex;
+            gap: 1.8rem;
+            flex-wrap: wrap;
+        }
+        .nav-links a {
+            color: #f1f9f0;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s;
+            font-size: 1.05rem;
+        }
+        .nav-links a:hover {
+            color: #facc15;
+            transform: translateY(-2px);
+        }
+
+        /* main container */
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1.5rem;
+        }
+
+        /* Hero section */
+        .hero {
+            background: white;
+            border-radius: 2rem;
+            padding: 2rem 2rem;
+            margin-bottom: 2.5rem;
+            box-shadow: 0 20px 30px -12px rgba(0,0,0,0.1);
+            text-align: center;
+            border-bottom: 6px solid #2c7a4d;
+        }
+        .hero h1 {
+            font-size: 2.5rem;
+            color: #14532d;
+            margin-bottom: 0.5rem;
+        }
+        .hero h1 i {
+            color: #facc15;
+            margin-left: 10px;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            color: #2d4a3b;
+            max-width: 800px;
+            margin: 1rem auto;
+        }
+        .goal-badge {
+            display: inline-block;
+            background: #14532d;
+            padding: 0.4rem 1.2rem;
+            border-radius: 40px;
+            color: white;
+            font-weight: bold;
+            margin-top: 0.8rem;
+        }
+
+        /* cards general */
+        .section-title {
+            font-size: 1.9rem;
+            font-weight: 700;
+            margin: 2rem 0 1rem 0;
+            border-right: 7px solid #2c7a4d;
+            padding-right: 1rem;
+            color: #0a2e22;
+        }
+        .grid-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.8rem;
+            margin: 1.5rem 0;
+        }
+        .card {
+            background: white;
+            border-radius: 1.5rem;
+            padding: 1.5rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            border: 1px solid #e2efe5;
+        }
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 25px 30px -12px rgba(0,0,0,0.15);
+        }
+        .card-icon {
+            font-size: 2.5rem;
+            color: #2c7a4d;
+            margin-bottom: 1rem;
+        }
+        .card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 0.75rem;
+            color: #1f5e3a;
+        }
+
+        /* table styles for environmental impact */
+        .impact-table {
+            background: white;
+            border-radius: 1.5rem;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+            margin: 1.5rem 0;
+        }
+        .impact-table table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 1rem;
+        }
+        .impact-table th {
+            background: #1f5e3a;
+            color: white;
+            padding: 1rem;
+            font-size: 1.1rem;
+        }
+        .impact-table td {
+            padding: 1rem;
+            border-bottom: 1px solid #d1e0d6;
+            text-align: right;
+        }
+        .impact-table tr:last-child td {
+            border-bottom: none;
+        }
+        .impact-table tr:nth-child(even) {
+            background: #f8fbf9;
+        }
+
+        /* steps list interactive */
+        .steps-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            margin: 1.5rem 0;
+        }
+        .step-item {
+            background: white;
+            border-radius: 1.2rem;
+            padding: 1rem 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+            transition: 0.2s;
+            border-right: 5px solid #facc15;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+        }
+        .step-number {
+            background: #0f3b2c;
+            color: white;
+            width: 40px;
+            height: 40px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 60px;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+        .step-text {
+            flex: 1;
+            font-size: 1.05rem;
+            font-weight: 500;
+        }
+        .step-btn {
+            background: #eef4f0;
+            border: none;
+            padding: 0.4rem 1rem;
+            border-radius: 2rem;
+            cursor: pointer;
+            font-family: 'Cairo', sans-serif;
+            font-weight: 600;
+            transition: 0.2s;
+            color: #14532d;
+        }
+        .step-btn:hover {
+            background: #2c7a4d;
+            color: white;
+            transform: scale(0.96);
+        }
+        .extra-info {
+            width: 100%;
+            background: #fef9e6;
+            padding: 0.8rem;
+            border-radius: 1rem;
+            margin-top: 0.5rem;
+            font-size: 0.9rem;
+            display: none;
+            border-right: 3px solid #facc15;
+        }
+
+        /* quote / partnership */
+        .callout {
+            background: #14532d;
+            color: white;
+            padding: 2rem;
+            border-radius: 2rem;
+            text-align: center;
+            margin: 2.5rem 0;
+        }
+        .callout i {
+            font-size: 3rem;
+            color: #facc15;
+        }
+
+        footer {
+            background: #0a2e22;
+            color: #cbd5c3;
+            text-align: center;
+            padding: 1.5rem;
+            margin-top: 3rem;
+        }
+
+        @media (max-width: 750px) {
+            .nav-container {
+                flex-direction: column;
+                gap: 0.8rem;
+            }
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+            .section-title {
+                font-size: 1.6rem;
+            }
+            .step-item {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+        button {
+            background: none;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <div class="nav-container">
+        <div class="logo">
+            <i class="fas fa-solar-panel"></i>
+            <span>SDG 7 | طاقة نظيفة</span>
+        </div>
+        <div class="nav-links">
+            <a href="#info">معلومات أساسية</a>
+            <a href="#environment">التأثير البيئي</a>
+            <a href="#steps">خطوات للأفراد</a>
+        </div>
+    </div>
+</div>
+
+<div class="container">
+    <div class="hero">
+        <h1><i class="fas fa-bolt"></i> طاقة نظيفة وبأسعار معقولة</h1>
+        <p>ضمان حصول الجميع على طاقة حديثة وموثوقة ومستدامة بأسعار معقولة بحلول عام 2030.</p>
+        <div class="goal-badge">
+            <i class="fas fa-leaf"></i> الهدف السابع من أهداف التنمية المستدامة
+        </div>
+    </div>
+
+    <!-- معلومات أساسية -->
+    <div id="info">
+        <div class="section-title"><i class="fas fa-info-circle"></i> معلومات أساسية عن الهدف</div>
+        <div class="grid-cards">
+            <div class="card">
+                <div class="card-icon"><i class="fas fa-calendar-alt"></i></div>
+                <h3>تاريخ الاستحقاق</h3>
+                <p>عام 2030، ضمن خطة "تحويل عالمنا" لأهداف التنمية المستدامة.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon"><i class="fas fa-chart-line"></i></div>
+                <h3>المؤشرات الرئيسية</h3>
+                <p>✓ زيادة حصة الطاقة المتجددة عالمياً.<br>✓ مضاعفة معدل تحسين كفاءة الطاقة.<br>✓ توفير الكهرباء للجميع، خاصة المناطق الريفية.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon"><i class="fas fa-globe-asia"></i></div>
+                <h3>الرقم العالمي</h3>
+                <p>لا يزال حوالي 733 مليون شخص بدون كهرباء. الطاقة النظيفة توفر فرص التنمية.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- التأثير الإيجابي على البيئة -->
+    <div id="environment">
+        <div class="section-title"><i class="fas fa-seedling"></i> التأثير الإيجابي على البيئة</div>
+        <div class="impact-table">
+            <table>
+                <thead>
+                    <tr><th>المشكلة البيئية</th><th>كيف يحلها الهدف السابع</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>🔴 الاحتباس الحراري</td><td>يقلل انبعاثات CO₂ باستبدال الوقود الأحفوري بالشمس والرياح.</td></tr>
+                    <tr><td>💨 تلوث الهواء</td><td>يلغي العوادم السامة والجسيمات الدقيقة، فيحسن صحة الجهاز التنفسي.</td></tr>
+                    <tr><td>💧 ندرة المياه</td><td>محطات الطاقة المتجددة تستهلك مياه أقل بكثير من محطات الفحم والغاز.</td></tr>
+                    <tr><td>⚠️ النفايات السامة</td><td>لا مخلفات إشعاعية ولا كيميائية خطيرة من الطاقة الشمسية/الرياح.</td></tr>
+                    <tr><td>🦋 تدمير المواطن الطبيعية</td><td>إبطاء التغير المناخي يحمي الغابات والشعاب المرجانية والأنواع المهددة.</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <div class="card" style="background:#eef4ea;">
+            <p><i class="fas fa-check-circle" style="color:#2c7a4d;"></i> <strong>خلاصة:</strong> الطاقة النظيفة تقلل الانبعاثات، تحسن جودة الهواء، توفر المياه، وتحمي التنوع البيولوجي. إنها مفتاح الاستدامة البيئية.</p>
+        </div>
+    </div>
+
+    <!-- خطوات لكل فرد (تفاعلية) -->
+    <div id="steps">
+        <div class="section-title"><i class="fas fa-users"></i> خطوات واضحة لكل فرد من المجتمع</div>
+        <div class="steps-list" id="stepsList">
+            <!-- سيتم إدراج الخطوات بواسطة JS ولكن نضعها يدويا مع إمكانية التفاعل -->
+        </div>
+        <div class="callout">
+            <i class="fas fa-hand-holding-heart"></i>
+            <h3 style="margin: 10px 0;">معًا نصنع التغيير</h3>
+            <p>كل خطوة صغيرة تقوم بها — إطفاء جهاز، تركيب لمبة led، أو مشاركة معلومة — تساهم في مستقبل أنظف وأكثر استدامة.</p>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <p><i class="fas fa-solar-panel"></i> الهدف السابع: طاقة نظيفة وبأسعار معقولة — من أجل الناس، الكوكب، الازدهار والشراكة.</p>
+    <p style="margin-top: 8px; font-size: 0.85rem;">أهداف التنمية المستدامة | Transforming Our World: The 2030 Agenda</p>
+</footer>
+
+<script>
+    // قائمة الخطوات التفصيلية + الرسائل الإضافية
+    const stepsData = [
+        { step: 1, text: "استبدل اللمبات العادية بـ LED موفرة للطاقة.", tip: "اللمبات LED توفر حتى 75% من الكهرباء وتدوم لفترة أطول." },
+        { step: 2, text: "افصل الأجهزة عند عدم الاستخدام (الراوتر، التلفزيون، الشواحن).", tip: "وضع الاستعداد (Standby) يستهلك 5-10% من فاتورتك! افصلها بالكامل." },
+        { step: 3, text: "استخدم غسالة الأطباق والملابس فقط عند امتلائها.", tip: "تشغيل الغسالة نصف ممتلئة يهدر كهرباء وماء، انتظر حتى تمتلئ." },
+        { step: 4, text: "فكر في تركيب سخان شمسي على سطح المنزل.", tip: "يوفر 50-70% من فاتورة تسخين المياه، ويعمل بالطاقة المجانية." },
+        { step: 5, text: "اشتري أجهزة منزلية بكفاءة عالية A++ أو A+++.", tip: "قد تكون أعلى سعراً لكنها توفر المال على المدى الطويل وتقلل الاستهلاك." },
+        { step: 6, text: "شارك جيرانك ومجتمعك بمعلومة عن فوائد الطاقة النظيفة.", tip: "الوعي المجتمعي يخلق ضغط إيجابي نحو استخدام الطاقة المتجددة." },
+        { step: 7, text: "اطلب من مدرسة أو مسجدك تركيب إنارة شمسية للمرافق العامة.", tip: "المباني الدينية والتعليمية نموذج يحتذى به في الترشيد." },
+        { step: 8, text: "شجع المطاعم والمحلات على استخدام الطاقة الشمسية في التهوية أو الإضاءة.", tip: "ادعم الأعمال التجارية الخضراء بقوة المستهلك." },
+        { step: 9, text: "استخدم الدراجة أو المشي للمسافات القصيرة بدلاً من السيارة.", tip: "يقلل استهلاك الوقود الأحفوري ويحسن صحتك." },
+        { step: 10, text: "اسأل مسئوليك المحليين عن خطط تركيب الألواح الشمسية على الأسطح الحكومية.", tip: "المشاركة المدنية تحفز القرارات الخضراء." }
+    ];
+
+    const stepsContainer = document.getElementById('stepsList');
+
+    function buildSteps() {
+        stepsContainer.innerHTML = '';
+        stepsData.forEach(item => {
+            const stepDiv = document.createElement('div');
+            stepDiv.className = 'step-item';
+
+            const numberSpan = document.createElement('span');
+            numberSpan.className = 'step-number';
+            numberSpan.innerText = item.step;
+
+            const textSpan = document.createElement('span');
+            textSpan.className = 'step-text';
+            textSpan.innerText = item.text;
+
+            const btn = document.createElement('button');
+            btn.className = 'step-btn';
+            btn.innerHTML = '<i class="fas fa-lightbulb"></i> اعرف المزيد';
+            btn.setAttribute('data-step', item.step);
+
+            const extraDiv = document.createElement('div');
+            extraDiv.className = 'extra-info';
+            extraDiv.innerHTML = `<i class="fas fa-info-circle" style="margin-left:5px;"></i> ${item.tip}`;
+            extraDiv.style.display = 'none';
+
+            btn.addEventListener('click', function(e) {
+                e.stopPropagation();
+                if (extraDiv.style.display === 'none' || extraDiv.style.display === '') {
+                    extraDiv.style.display = 'block';
+                    btn.innerHTML = '<i class="fas fa-times"></i> إخفاء';
+                } else {
+                    extraDiv.style.display = 'none';
+                    btn.innerHTML = '<i class="fas fa-lightbulb"></i> اعرف المزيد';
+                }
+            });
+
+            stepDiv.appendChild(numberSpan);
+            stepDiv.appendChild(textSpan);
+            stepDiv.appendChild(btn);
+            stepDiv.appendChild(extraDiv);
+            stepsContainer.appendChild(stepDiv);
+        });
+    }
+
+    buildSteps();
+
+    // إضافة تأثير تفاعلي صغير (تحريك سلس عند النقر على الروابط)
+    document.querySelectorAll('.nav-links a').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            e.preventDefault();
+            const targetId = this.getAttribute('href').substring(1);
+            const targetElement = document.getElementById(targetId);
+            if(targetElement) {
+                targetElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        });
+    });
+</script>
+</body>
+</html>
